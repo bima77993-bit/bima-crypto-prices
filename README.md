@@ -78,3 +78,5 @@ or Durable Objects are used — every setting is a constant in
 - `test/test.mjs` — local test harness (16 tests, self-contained)
 - `wrangler.toml` — Cloudflare Workers config
 - `README.md` — this file
+
+<!-- deploy-trigger: connect Cloudflare Workers Git integration (2026-11-29) -->
